@@ -16,4 +16,4 @@ all peaks are stored around here in an intermediary list
 
 hope this interests someone ig
 
-P.S. i also added in my subsample maker. the bowtie job easily takes 2-3 hours on normal datasets. i recommend subsampling the data for faster execution and troubleshooting.
+P.S. i also added in my subsample maker. the bowtie job easily takes 2-3 hours on mice datasets. i recommend subsampling the data for faster execution and troubleshooting.
